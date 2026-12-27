@@ -1,13 +1,19 @@
 # Archived Projects
-![Cover Image](cover.png)
-This repo contains old data science and ML projects from my previous GitHub account.
+
+This repo contains my older data science, AI, and ML projects.
+
+> **Username note:** My GitHub username changed from `git-ishaan-kumar` to `ishaan-kumar0`.
+
 ## Projects
-- **Amazon Clone** - This project is a clone of Amazon built using Flask, a lightweight Python web framework. The website replicates core functionalities of Amazon.com, providing users with a familiar e-commerce experience. Users can create accounts, browse products, manage their shopping carts, place orders, and write product reviews.
-- **Breast Cancer Classification** - Predicts tumors to be benign or malignant, with classifiers such as ``Logistic Regression``, ``K Nearest Neighbors``, ``Support Vector Machine``, ``Decision Tree``, ``Random Forest``, ``Gradient Boosting``, and ``Gaussian Naive Bayes``.
-- **Fuel Efficiency** - Predicts fuel efficiency of a car using Tensorflow.
-- **House Price Regression** - Predicts house prices in Ames, Iowa using various regression techniques such as ``Linear Regression``, ``Ridge Regression``, ``Lasso Regression`` ``ElasticNet Regression``, ``Decision Tree Regression``, Random Forest Regression``, ``Gradient Boosting Regression``, ``AdaBoost Regression``, ``K-Nearest Neighbors Regression``, ``Support Vector Regression (SVR)``, ``XGBoost Regression``, ``LightGBM Regression``, and ``CatBoost Regression``.
-- **Loan Approval Classification** - Predicts if a loan will be accepted or rejected based on input data.
-- **Spam Email Detection** - A natural language processing project that detects if a given email is spam or not spam (ham).
+
+- **[Amazon Clone](amazon-clone/)** - A Flask e-commerce site with account creation, product browsing, shopping carts, orders, and product reviews.
+- **[Breast Cancer Classification](breast-cancer-classification/)** - Classifies tumors as benign or malignant using several machine learning models, including logistic regression, support vector machines, decision trees, random forests, and gradient boosting.
+- **[Fuel Efficiency](fuel-efficiency/)** - Predicts vehicle fuel efficiency using TensorFlow.
+- **[House Price Regression](house-price-regression/)** - Predicts house prices in Ames, Iowa, using a range of regression models, from linear and regularized regression to tree-based methods and boosting.
+- **[Loan Approval Classification](loan-approval-classification/)** - Predicts whether a loan will be approved based on input data.
+- **[Spam Email Detection](spam-email-detection/)** - Uses natural language processing to classify email as spam or not spam (ham).
+- **[Taco Bell Order Bot](tacobell-order-bot/)** - A simulation of a chatbot that takes Taco Bell orders using a mock menu. Users can add, remove, and edit items; customize items and sizes; and receive a calculated total with a structured JSON receipt. The chatbot is powered by Google's Gemini API and the interface is built with Streamlit. [Try the live demo](https://tacobell-order-bot.streamlit.app/).
 
 ## Notes
-- For **Spam Email Detection**, the dataset did not successfully transfer over. 
+
+- The dataset for **Spam Email Detection** did not transfer successfully, so that project may not run as archived.
