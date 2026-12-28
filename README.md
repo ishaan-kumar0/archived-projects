@@ -12,7 +12,7 @@ This repo contains my older data science, AI, and ML projects.
 - **[House Price Regression](house-price-regression/)** - Predicts house prices in Ames, Iowa, using a range of regression models, from linear and regularized regression to tree-based methods and boosting.
 - **[Loan Approval Classification](loan-approval-classification/)** - Predicts whether a loan will be approved based on input data.
 - **[Spam Email Detection](spam-email-detection/)** - Uses natural language processing to classify email as spam or not spam (ham).
-- **[Taco Bell Order Bot](tacobell-order-bot/)** - A simulation of a chatbot that takes Taco Bell orders using a mock menu. Users can add, remove, and edit items; customize items and sizes; and receive a calculated total with a structured JSON receipt. The chatbot is powered by Google's Gemini API and the interface is built with Streamlit. [Try the live demo](https://tacobell-order-bot.streamlit.app/).
+- **[Taco Bell Order Bot](tacobell-order-bot/)** - A simulation of a chatbot that takes Taco Bell orders using a mock menu where users can add, remove, and edit items.
 
 ## Notes
 
